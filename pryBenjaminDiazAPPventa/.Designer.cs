@@ -35,9 +35,9 @@
             this.dtpFecha = new System.Windows.Forms.DateTimePicker();
             this.nudCantidad = new System.Windows.Forms.NumericUpDown();
             this.cboProducto = new System.Windows.Forms.ComboBox();
-            this.txtPrecioUnitario = new System.Windows.Forms.TextBox();
             this.btnRegistrar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
+            this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
             this.SuspendLayout();
             // 
@@ -102,13 +102,6 @@
             this.cboProducto.Size = new System.Drawing.Size(175, 21);
             this.cboProducto.TabIndex = 6;
             // 
-            // txtPrecioUnitario
-            // 
-            this.txtPrecioUnitario.Location = new System.Drawing.Point(183, 208);
-            this.txtPrecioUnitario.Name = "txtPrecioUnitario";
-            this.txtPrecioUnitario.Size = new System.Drawing.Size(174, 20);
-            this.txtPrecioUnitario.TabIndex = 7;
-            // 
             // btnRegistrar
             // 
             this.btnRegistrar.Location = new System.Drawing.Point(410, 64);
@@ -127,14 +120,22 @@
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
             // 
+            // maskedTextBox1
+            // 
+            this.maskedTextBox1.Location = new System.Drawing.Point(186, 206);
+            this.maskedTextBox1.Mask = "00000000";
+            this.maskedTextBox1.Name = "maskedTextBox1";
+            this.maskedTextBox1.Size = new System.Drawing.Size(55, 20);
+            this.maskedTextBox1.TabIndex = 10;
+            // 
             // frmApp
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 297);
+            this.Controls.Add(this.maskedTextBox1);
             this.Controls.Add(this.btnCancelar);
             this.Controls.Add(this.btnRegistrar);
-            this.Controls.Add(this.txtPrecioUnitario);
             this.Controls.Add(this.cboProducto);
             this.Controls.Add(this.nudCantidad);
             this.Controls.Add(this.dtpFecha);
@@ -159,9 +160,9 @@
         private System.Windows.Forms.DateTimePicker dtpFecha;
         private System.Windows.Forms.NumericUpDown nudCantidad;
         private System.Windows.Forms.ComboBox cboProducto;
-        private System.Windows.Forms.TextBox txtPrecioUnitario;
         private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.Button btnCancelar;
+        private System.Windows.Forms.MaskedTextBox maskedTextBox1;
     }
 }
 
