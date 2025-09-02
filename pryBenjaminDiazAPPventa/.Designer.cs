@@ -37,7 +37,8 @@
             this.cboProducto = new System.Windows.Forms.ComboBox();
             this.btnRegistrar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
-            this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
+            this.mtbPrecioUnitario = new System.Windows.Forms.MaskedTextBox();
+            this.lblResultadoRegistro = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
             this.SuspendLayout();
             // 
@@ -97,10 +98,14 @@
             // cboProducto
             // 
             this.cboProducto.FormattingEnabled = true;
+            this.cboProducto.Items.AddRange(new object[] {
+            "RAM",
+            "Gabinete"});
             this.cboProducto.Location = new System.Drawing.Point(182, 105);
             this.cboProducto.Name = "cboProducto";
             this.cboProducto.Size = new System.Drawing.Size(175, 21);
             this.cboProducto.TabIndex = 6;
+            this.cboProducto.TextChanged += new System.EventHandler(this.cboProducto_TextChanged);
             // 
             // btnRegistrar
             // 
@@ -110,6 +115,7 @@
             this.btnRegistrar.TabIndex = 8;
             this.btnRegistrar.Text = "Registrar";
             this.btnRegistrar.UseVisualStyleBackColor = true;
+            this.btnRegistrar.Click += new System.EventHandler(this.btnRegistrar_Click);
             // 
             // btnCancelar
             // 
@@ -120,20 +126,31 @@
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
             // 
-            // maskedTextBox1
+            // mtbPrecioUnitario
             // 
-            this.maskedTextBox1.Location = new System.Drawing.Point(186, 206);
-            this.maskedTextBox1.Mask = "00000000";
-            this.maskedTextBox1.Name = "maskedTextBox1";
-            this.maskedTextBox1.Size = new System.Drawing.Size(55, 20);
-            this.maskedTextBox1.TabIndex = 10;
+            this.mtbPrecioUnitario.Location = new System.Drawing.Point(186, 206);
+            this.mtbPrecioUnitario.Mask = "00000000";
+            this.mtbPrecioUnitario.Name = "mtbPrecioUnitario";
+            this.mtbPrecioUnitario.Size = new System.Drawing.Size(55, 20);
+            this.mtbPrecioUnitario.TabIndex = 10;
+            this.mtbPrecioUnitario.TextChanged += new System.EventHandler(this.maskedTextBox1_TextChanged);
+            // 
+            // lblResultadoRegistro
+            // 
+            this.lblResultadoRegistro.AutoSize = true;
+            this.lblResultadoRegistro.Location = new System.Drawing.Point(154, 252);
+            this.lblResultadoRegistro.Name = "lblResultadoRegistro";
+            this.lblResultadoRegistro.Size = new System.Drawing.Size(35, 13);
+            this.lblResultadoRegistro.TabIndex = 11;
+            this.lblResultadoRegistro.Text = "label1";
             // 
             // frmApp
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 297);
-            this.Controls.Add(this.maskedTextBox1);
+            this.Controls.Add(this.lblResultadoRegistro);
+            this.Controls.Add(this.mtbPrecioUnitario);
             this.Controls.Add(this.btnCancelar);
             this.Controls.Add(this.btnRegistrar);
             this.Controls.Add(this.cboProducto);
@@ -162,7 +179,8 @@
         private System.Windows.Forms.ComboBox cboProducto;
         private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.Button btnCancelar;
-        private System.Windows.Forms.MaskedTextBox maskedTextBox1;
+        private System.Windows.Forms.MaskedTextBox mtbPrecioUnitario;
+        private System.Windows.Forms.Label lblResultadoRegistro;
     }
 }
 
